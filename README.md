@@ -35,7 +35,8 @@ payer, et il existe aussi pour les téléphones Android.
 - **Intégration aux navigateurs** Chrome, Edge, Brave et Firefox : Fulgur prend en charge les
   téléchargements du navigateur, avec le choix du nom et du dossier.
 - **Vidéos** : fichiers MP4/WebM et streaming non protégé (HLS, DASH), avec choix de la qualité.
-- **YouTube** : une vidéo à la fois, choix de la qualité ou audio seul.
+- **YouTube** : une vidéo à la fois, choix de la qualité ou audio seul. Le moteur YouTube se met
+  à jour tout seul au démarrage, sans attendre une nouvelle version de Fulgur.
 - **Torrents** : fichiers `.torrent` et liens magnet, avec choix des fichiers.
 - Rangement automatique par type (Vidéos, Musique, Documents, Archives…).
 
@@ -65,6 +66,8 @@ payer, et il existe aussi pour les téléphones Android.
 ### Mises à jour
 Fulgur vérifie au démarrage si une version plus récente est publiée ici et propose de
 l'installer. Sur Android, c'est le système qui demande la confirmation finale.
+Sur Windows, le moteur YouTube (yt-dlp) se met en plus à jour seul à chaque démarrage, avec sa
+propre vérification des fichiers.
 
 ## Limites à connaître
 - Projet jeune, développé par une seule personne : des défauts sont possibles.
@@ -77,7 +80,8 @@ l'installer. Sur Android, c'est le système qui demande la confirmation finale.
 
 ## Vie privée
 Fulgur n'a pas de serveur : il ne collecte rien et n'envoie aucune donnée à son auteur. Ses seules
-connexions sont vos téléchargements et la vérification des mises à jour sur cette page GitHub.
+connexions sont vos téléchargements, la vérification des mises à jour sur cette page GitHub et,
+sur Windows, celle du moteur YouTube sur la page GitHub de yt-dlp.
 
 ## Usage responsable
 Téléchargez uniquement des contenus dont vous détenez les droits ou dont la licence l'autorise, et
